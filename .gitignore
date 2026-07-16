@@ -1,0 +1,15 @@
+# Simulation outputs
+*.vcd
+*.vvp
+
+# Logs
+*.log
+
+# GTKWave save files
+*.gtkw
+
+# Temporary files
+*.tmp
+
+# VS Code
+.vscode/
